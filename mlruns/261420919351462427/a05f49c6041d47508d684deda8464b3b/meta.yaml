@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/ramya/Downloads/DVC_MLflow_Experiment1/mlruns/261420919351462427/a05f49c6041d47508d684deda8464b3b/artifacts
+end_time: 1785383918359
+entry_point_name: ''
+experiment_id: '261420919351462427'
+lifecycle_stage: active
+run_id: a05f49c6041d47508d684deda8464b3b
+run_name: thoughtful-horse-466
+run_uuid: a05f49c6041d47508d684deda8464b3b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1785383896499
+status: 3
+tags: []
+user_id: Ramya

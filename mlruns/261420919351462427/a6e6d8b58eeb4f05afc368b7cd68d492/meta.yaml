@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/ramya/Downloads/DVC_MLflow_Experiment1/mlruns/261420919351462427/a6e6d8b58eeb4f05afc368b7cd68d492/artifacts
+end_time: 1785384006602
+entry_point_name: ''
+experiment_id: '261420919351462427'
+lifecycle_stage: active
+run_id: a6e6d8b58eeb4f05afc368b7cd68d492
+run_name: painted-grub-51
+run_uuid: a6e6d8b58eeb4f05afc368b7cd68d492
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1785383997070
+status: 3
+tags: []
+user_id: Ramya

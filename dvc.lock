@@ -1,0 +1,18 @@
+schema: '2.0'
+stages:
+  train:
+    cmd: python src/train.py
+    deps:
+    - path: data/iris.csv
+      hash: md5
+      md5: 21d441a28bce4417276097df955afc50
+      size: 2928
+    - path: src/train.py
+      hash: md5
+      md5: e8f6d2d12fe54c574bd3d3e3e24abe8b
+      size: 1324
+    outs:
+    - path: models/model.pkl
+      hash: md5
+      md5: 0635699f89ef100c9a4c96f6df533295
+      size: 19745
