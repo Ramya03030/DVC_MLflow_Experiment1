@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/ramya/Downloads/DVC_MLflow_Experiment1/mlruns/261420919351462427/15475803b38f41f89a9685e236ae4aa6/artifacts
+end_time: 1785383402445
+entry_point_name: ''
+experiment_id: '261420919351462427'
+lifecycle_stage: active
+run_id: 15475803b38f41f89a9685e236ae4aa6
+run_name: classy-steed-545
+run_uuid: 15475803b38f41f89a9685e236ae4aa6
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1785383393353
+status: 3
+tags: []
+user_id: Ramya

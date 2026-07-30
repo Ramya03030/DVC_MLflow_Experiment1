@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/ramya/Downloads/DVC_MLflow_Experiment1/mlruns/261420919351462427/bdf075ceae66498fa8075de2697d6341/artifacts
+end_time: 1785383350997
+entry_point_name: ''
+experiment_id: '261420919351462427'
+lifecycle_stage: active
+run_id: bdf075ceae66498fa8075de2697d6341
+run_name: powerful-quail-766
+run_uuid: bdf075ceae66498fa8075de2697d6341
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1785383344445
+status: 3
+tags: []
+user_id: Ramya
